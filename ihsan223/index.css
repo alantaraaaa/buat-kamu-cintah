@@ -1,0 +1,58 @@
+body {
+    background-color: #fce4ec; /* Latar belakang pink muda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.hand-container {
+    position: relative;
+    font-size: 15rem; /* Ukuran ikon tangan */
+    color: #e91e63; /* Warna pink gelap untuk tangan */
+    animation: heartbeat 1.5s infinite;
+}
+
+.hand-icon {
+    /* Mengatur posisi ikon tangan */
+    position: relative;
+    z-index: 1;
+}
+
+.heart-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    font-weight: bold;
+    color: white; /* Warna teks putih */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Bayangan teks */
+    animation: blink 1.5s infinite;
+    z-index: 2; /* Agar teks berada di atas ikon tangan */
+}
+
+/* Animasi detak jantung */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Animasi berkedip untuk teks */
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}

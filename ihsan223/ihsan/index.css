@@ -1,0 +1,79 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%); /* Gradien pink-oranye */
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-out;
+}
+
+h1 {
+    font-size: 5rem; /* Ukuran font besar untuk AIS */
+    color: #e91e63; /* Warna pink gelap */
+    margin-bottom: 30px;
+    letter-spacing: 5px; /* Jarak antar huruf */
+    animation: textPop 1.5s ease-out infinite alternate; /* Animasi teks pop */
+}
+
+button {
+    background-color: #ff6f61; /* Merah oranye */
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    font-size: 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 111, 97, 0.4);
+    outline: none;
+}
+
+button:hover {
+    background-color: #e94e3a; /* Merah lebih gelap saat hover */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 111, 97, 0.6);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(255, 111, 97, 0.4);
+}
+
+#message {
+    margin-top: 30px;
+    font-size: 1.8rem;
+    color: #e91e63;
+    font-weight: bold;
+    animation: fadeInMessage 0.8s ease-out forwards;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Keyframes untuk animasi */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes textPop {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
+}
+
+@keyframes fadeInMessage {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
